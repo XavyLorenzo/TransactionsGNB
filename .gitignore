@@ -1,0 +1,33 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/
+.vsconfig
+*.log
+*.tmp
+*.cache
+*.db
+*.pdb
+.env
+secrets.json
+.vscode/
+.idea/
+.DS_Store
+
+# Rider
+.idea/
+
+# Visual Studio Code workspace
+*.code-workspace
+
+# NuGet
+*.nupkg
+# build output
+project.lock.json
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
